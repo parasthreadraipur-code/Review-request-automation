@@ -1,61 +1,6 @@
 {
-  "fetchedAt": 1796751425403,
+  "fetchedAt": 1796785838292,
   "orders": [
-    {
-      "BuyerInfo": {},
-      "AmazonOrderId": "403-7742276-5477108",
-      "EarliestDeliveryDate": "2026-11-28T18:30:00Z",
-      "EarliestShipDate": "2026-11-23T18:30:00Z",
-      "SalesChannel": "Amazon.in",
-      "AutomatedShippingSettings": {
-        "HasAutomatedShippingSettings": false
-      },
-      "OrderStatus": "Shipped",
-      "NumberOfItemsShipped": 1,
-      "OrderType": "StandardOrder",
-      "IsPremiumOrder": false,
-      "IsPrime": true,
-      "FulfillmentChannel": "MFN",
-      "NumberOfItemsUnshipped": 0,
-      "HasRegulatedItems": false,
-      "IsReplacementOrder": "false",
-      "IsSoldByAB": false,
-      "LatestShipDate": "2026-11-24T18:29:59Z",
-      "ShipServiceLevel": "Std IN EZ National COD",
-      "DefaultShipFromLocationAddress": {
-        "AddressLine2": "null",
-        "StateOrRegion": "CHHATTISGARH",
-        "AddressLine1": "null",
-        "PostalCode": "492007",
-        "City": "RAIPUR",
-        "CountryCode": "IN",
-        "Name": "null"
-      },
-      "IsISPU": false,
-      "MarketplaceId": "A21TJRUUN4KGV",
-      "LatestDeliveryDate": "2026-11-29T18:29:59Z",
-      "PurchaseDate": "2026-11-23T17:47:15Z",
-      "ShippingAddress": {
-        "StateOrRegion": "DELHI",
-        "PostalCode": "110027",
-        "City": "New Delhi",
-        "CountryCode": "IN"
-      },
-      "IsAccessPointOrder": false,
-      "PaymentMethod": "Other",
-      "IsBusinessOrder": false,
-      "OrderTotal": {
-        "CurrencyCode": "INR",
-        "Amount": "163.93"
-      },
-      "EasyShipShipmentStatus": "Delivered",
-      "PaymentMethodDetails": [
-        "Standard"
-      ],
-      "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-11-29T07:03:26Z",
-      "ShipmentServiceLevelCategory": "Standard"
-    },
     {
       "BuyerInfo": {},
       "AmazonOrderId": "402-2576566-1998742",
@@ -18104,12 +18049,12 @@
         "CurrencyCode": "INR",
         "Amount": "259.00"
       },
-      "EasyShipShipmentStatus": "PickedUp",
+      "EasyShipShipmentStatus": "OutForDelivery",
       "PaymentMethodDetails": [
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-03T09:51:20Z",
+      "LastUpdateDate": "2026-12-09T01:05:42Z",
       "ShipmentServiceLevelCategory": "Standard"
     },
     {
@@ -19560,12 +19505,12 @@
         "CurrencyCode": "INR",
         "Amount": "180.54"
       },
-      "EasyShipShipmentStatus": "PickedUp",
+      "EasyShipShipmentStatus": "OutForDelivery",
       "PaymentMethodDetails": [
         "CashOnDelivery"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-02T09:43:30Z",
+      "LastUpdateDate": "2026-12-09T01:39:39Z",
       "ShipmentServiceLevelCategory": "Standard"
     },
     {
@@ -24468,12 +24413,12 @@
         "CurrencyCode": "INR",
         "Amount": "125.13"
       },
-      "EasyShipShipmentStatus": "PickedUp",
+      "EasyShipShipmentStatus": "OutForDelivery",
       "PaymentMethodDetails": [
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-04T09:40:21Z",
+      "LastUpdateDate": "2026-12-09T02:18:25Z",
       "ShipmentServiceLevelCategory": "Standard"
     },
     {
@@ -25466,12 +25411,12 @@
         "CurrencyCode": "INR",
         "Amount": "163.93"
       },
-      "EasyShipShipmentStatus": "PickedUp",
+      "EasyShipShipmentStatus": "OutForDelivery",
       "PaymentMethodDetails": [
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-04T09:40:15Z",
+      "LastUpdateDate": "2026-12-09T03:08:46Z",
       "ShipmentServiceLevelCategory": "Standard"
     },
     {
@@ -28529,7 +28474,7 @@
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-07T11:51:53Z",
+      "LastUpdateDate": "2026-12-08T17:55:01Z",
       "ShipmentServiceLevelCategory": "Standard"
     },
     {
@@ -31450,7 +31395,7 @@
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-08T12:31:05Z",
+      "LastUpdateDate": "2026-12-08T17:52:28Z",
       "ShipmentServiceLevelCategory": "Standard"
     },
     {
